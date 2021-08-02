@@ -12,7 +12,7 @@ vise vs -t dos -d ../structure_opt -uis LVTOT True LAECHG True LELF True KPAR 1
 
 ### making all the input files for defect directories
 
-for i in `file *_*_* perfect | grep dir | cut -d: -f1`;do cd $i; vise vs -t defect ; cd ../;done
+for i in \`file *_*_* perfect | grep dir | cut -d: -f1\`;do cd $i; vise vs -t defect ; cd ../;done
 
 ### phonon calc with DFPT 
 
