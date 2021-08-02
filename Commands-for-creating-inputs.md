@@ -14,6 +14,8 @@ vise vs -t dos -d ../structure_opt -uis LVTOT True LAECHG True LELF True KPAR 1
 
 for i in `file *_*_* perfect | grep dir | cut -d: -f1`;do cd $i; vise vs -t defect ; cd ../;done
 
-### phonon calc with vise 
+### phonon calc with DFPT 
+
+The POSCAR needs to be supercell.
 
 vise vs -t dielectric_dfpt --options kpt_mode uniform -uis LEPSILON False
