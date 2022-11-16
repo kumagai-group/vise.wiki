@@ -16,6 +16,9 @@ for i in \`file *_*_* perfect | grep dir | cut -d: -f1\`;do cd $i; vise vs -t de
 
 ### phonon calc with DFPT 
 
-The POSCAR needs to be supercell.
+Construct supercell POSCAR
+vise_util mpp -u POSCAR_unitcell
+
+then run
 
 vise vs -t dielectric_dfpt --options kpt_mode uniform -uis LEPSILON False
