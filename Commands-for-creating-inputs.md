@@ -21,4 +21,4 @@ vise_util mpp -u POSCAR_unitcell
 
 then run
 
-vise vs -t dielectric_dfpt --options kpt_mode uniform -uis LEPSILON False
+vise vs -t dielectric_dfpt --uniform_kpt_mode -uis LEPSILON False
